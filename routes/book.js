@@ -140,7 +140,7 @@ router.post('/analyze', async function (req, res) {
 
   try {
     const completion = await openaiSDK.chat.completions.create({
-      model: "mistralai/mistral-7b-instruct",
+      model: "openai/gpt-5-mini",
       messages: [
         {
           role: 'user',
